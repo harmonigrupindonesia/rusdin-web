@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://rusdinproperti.com/sitemap.xml
+Sitemap: https://rusdinproperti.com/sitemap-lp.xml
