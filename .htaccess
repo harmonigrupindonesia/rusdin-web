@@ -1,0 +1,9 @@
+<IfModule mod_headers.c>
+  Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+</IfModule>
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_ACCEPT} text/markdown
+  RewriteCond %{REQUEST_URI} ^/$
+  RewriteRule ^$ /index.md [L,T=text/markdown]
+</IfModule>

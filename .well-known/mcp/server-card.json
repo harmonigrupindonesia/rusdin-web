@@ -1,0 +1,24 @@
+{
+  "name": "Rusdin Properti",
+  "version": "1.0.0",
+  "description": "Agent-readable information and contact tools for Rusdin Properti, seller of Harmoni Panorama Produktif durian garden plots in Bogor Timur, Indonesia.",
+  "endpoint": "https://rusdinproperti.com/",
+  "transport": "webmcp",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "get_harmoni_panorama_info",
+        "description": "Key facts and links about Harmoni Panorama Produktif plots."
+      },
+      {
+        "name": "contact_rusdin_properti_whatsapp",
+        "description": "WhatsApp contact link for price list, siteplan, or survey scheduling."
+      }
+    ]
+  },
+  "documentation": "https://rusdinproperti.com/llms.txt",
+  "contact": {
+    "telephone": "+62-812-1347-2159",
+    "whatsapp": "https://wa.me/6281213472159"
+  }
+}

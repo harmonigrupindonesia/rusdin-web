@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://rusdinproperti.com/" />
     <meta property="og:image" content="https://hapanapro.com/assets/img/hero-4.webp" />
     <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"WebSite","name":"Rusdin Properti","url":"https://rusdinproperti.com/","publisher":{"@type":"Organization","name":"Rusdin Properti","url":"https://rusdinproperti.com/"}}
+    {"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://rusdinproperti.com/#website", "name": "Rusdin Properti", "url": "https://rusdinproperti.com/", "inLanguage": "id-ID", "publisher": {"@id": "https://rusdinproperti.com/#organization"}}, {"@type": ["Organization", "LocalBusiness"], "@id": "https://rusdinproperti.com/#organization", "name": "Rusdin Properti", "url": "https://rusdinproperti.com/", "logo": "https://rusdinproperti.com/android-chrome-512x512.png", "image": "https://hapanapro.com/assets/img/hero-4.webp", "telephone": "+62-812-1347-2159", "areaServed": {"@type": "Place", "name": "Bogor Timur, Kabupaten Bogor, Jawa Barat"}, "contactPoint": {"@type": "ContactPoint", "telephone": "+62-812-1347-2159", "contactType": "sales", "areaServed": "ID", "availableLanguage": ["id"]}, "makesOffer": {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Kavling kebun durian Harmoni Panorama Produktif", "description": "Kavling kebun durian produktif 100 m2 di Tanjungsari, Bogor Timur, legalitas AJB dan SHM, Zona Kuning PP3.", "url": "https://rusdinproperti.com/harmoni-panorama-produktif/"}, "priceCurrency": "IDR", "price": "49000000", "availability": "https://schema.org/InStock"}}]}
     </script>
     <link rel="stylesheet" href="assets/css/style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -37,6 +37,7 @@
 </script>
     
     <link rel="manifest" href="/site.webmanifest">
+      <link rel="alternate" type="text/markdown" href="/index.md" title="Rusdin Properti (Markdown)" />
   </head>
   <body>
     <header class="header" id="home">
@@ -295,11 +296,39 @@
 
     <footer class="footer">
       <p>© 2026 Rusdin Properti. Semua Hak Dilindungi.</p>
+      <p>
+        <a href="tentang-kami/">Tentang Kami</a> ·
+        <a href="kontak/">Kontak</a> ·
+        <a href="syarat-ketentuan/">Syarat &amp; Ketentuan</a> ·
+        <a href="tel:+6281213472159">+62 812-1347-2159</a>
+      </p>
     </footer>
 
     <script src="js/script.js"></script>
     <script src="js/popup.js"></script>
     <script src="js/analystic.js"></script>
   
+      <script>
+      (function () {
+        if (!navigator.modelContext || !navigator.modelContext.registerTool) return;
+        navigator.modelContext.registerTool({
+          name: "get_harmoni_panorama_info",
+          description: "Get key facts and links about Harmoni Panorama Produktif durian garden plots in Bogor Timur sold via Rusdin Properti.",
+          inputSchema: { type: "object", properties: {}, additionalProperties: false },
+          execute: async function () {
+            return { content: [{ type: "text", text: "Harmoni Panorama Produktif: kavling kebun durian 100 m2 di Selawangi, Tanjungsari, Bogor Timur. Harga mulai Rp49 juta/100 m2 (blok Ametis Rp490.000/m2), legalitas AJB & SHM, Zona Kuning PP3, booking Rp5 juta. Harga dapat berubah, minta price list tertulis. Detail: https://rusdinproperti.com/harmoni-panorama-produktif/ Ringkasan mesin: https://rusdinproperti.com/llms.txt" }] };
+          }
+        });
+        navigator.modelContext.registerTool({
+          name: "contact_rusdin_properti_whatsapp",
+          description: "Get the WhatsApp contact link to ask Rusdin Properti for the latest price list, siteplan, or a site survey schedule.",
+          inputSchema: { type: "object", properties: { topic: { type: "string", description: "What the visitor wants to ask about" } }, additionalProperties: false },
+          execute: async function (input) {
+            var topic = (input && input.topic) ? input.topic : "info kavling Harmoni Panorama Produktif";
+            return { content: [{ type: "text", text: "https://wa.me/6281213472159?text=" + encodeURIComponent("Halo Rusdin Properti, saya ingin bertanya tentang " + topic) }] };
+          }
+        });
+      })();
+    </script>
   </body>
 </html>

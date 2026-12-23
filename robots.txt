@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 
 Sitemap: https://rusdinproperti.com/sitemap.xml
 Sitemap: https://rusdinproperti.com/sitemap-lp.xml
