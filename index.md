@@ -25,3 +25,5 @@ Kavling kebun durian Bogor Timur — Harmoni Panorama Produktif.
 ## Kontak
 
 - WhatsApp/telepon: +62 812-1347-2159 (https://wa.me/6281213472159)
+
+Media sosial: @rusdinproperti
