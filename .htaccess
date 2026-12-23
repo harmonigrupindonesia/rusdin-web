@@ -3,6 +3,8 @@
 </IfModule>
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteRule ^public_html/(.*)$ /$1 [R=301,L]
+  RewriteRule ^public_html$ / [R=301,L]
   RewriteCond %{HTTP_ACCEPT} text/markdown
   RewriteCond %{REQUEST_URI} ^/$
   RewriteRule ^$ /index.md [L,T=text/markdown]
